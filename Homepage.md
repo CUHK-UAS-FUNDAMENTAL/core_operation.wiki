@@ -1,3 +1,0 @@
-# Indoor Tasks
-
-# Outdoor Tasks
