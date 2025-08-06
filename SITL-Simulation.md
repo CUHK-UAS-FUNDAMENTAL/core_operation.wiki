@@ -1,6 +1,6 @@
 ### Clone PX4
 
-```
+```sh
 git clone https://github.com/CUHK-UAS-FUNDAMENTAL/PX4-Autopilot.git
 git checkout -b mav.sitl
 git submodule update --init --recursive
@@ -8,12 +8,12 @@ bash ./PX4-Autopilot/Tools/setup/ubuntu.sh
 ```
 
 ### Build PX4
-```
+```sh
 make px4_sitl gazebo-classic
 ```
 
 ### Launching Gazebo Classic with ROS Wrappers
-```
+```sh
 cd <PX4-Autopilot_clone>
 DONT_RUN=1 make px4_sitl_default gazebo-classic
 source ~/catkin_ws/devel/setup.bash    # (optional)
