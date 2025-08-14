@@ -1,8 +1,7 @@
 ### Clone PX4
 
 ```sh
-git clone https://github.com/CUHK-UAS-FUNDAMENTAL/PX4-Autopilot.git
-git checkout -b mav.sitl
+git clone -b mav.sitl https://github.com/CUHK-UAS-FUNDAMENTAL/PX4-Autopilot.git
 git submodule update --init --recursive
 bash ./PX4-Autopilot/Tools/setup/ubuntu.sh
 ```
