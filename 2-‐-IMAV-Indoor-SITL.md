@@ -1,8 +1,10 @@
 ## Compile MID-360 plugin first
+```sh
 cd catkin_ws/src # or other directories
 git clone https://github.com/CUHK-UAS-FUNDAMENTAL/Mid360_simulation_plugin
 cd ..
 catkin_make
+```
 
 ## Launch PX4 SITL
 ```sh
